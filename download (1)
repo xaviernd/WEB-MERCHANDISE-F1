@@ -1,0 +1,40 @@
+# Portfolio Write-Up
+
+## Project Title
+
+F1 Store Web App — Laravel E-Commerce Platform
+
+## Short Description
+
+A full-stack e-commerce web application built with Laravel for selling Formula 1 merchandise, featuring product catalog, cart, checkout, payment gateway integration, order history, and admin dashboard.
+
+## Long Description
+
+F1 Store Web App is a Laravel-based e-commerce platform designed for Formula 1 merchandise. The system provides a complete shopping flow from product discovery to payment, while also giving administrators tools to manage products, users, and orders. The project demonstrates implementation of MVC architecture, database migration, seeders, authentication, role-based access control, and third-party payment integration using Midtrans.
+
+## What I Built
+
+- Designed and implemented product catalog pages using Laravel Blade.
+- Built cart and checkout flow for user transactions.
+- Integrated Midtrans payment process.
+- Created admin dashboard for product, order, and user management.
+- Modeled relational database tables using Laravel migrations.
+- Added seeders for initial products, drivers, teams, and roles.
+- Organized documentation so the project can be cloned, installed, and reviewed easily.
+
+## Skills Demonstrated
+
+- Laravel MVC architecture
+- Blade templating
+- Database migration and seeding
+- Authentication and authorization
+- CRUD operation
+- Payment gateway integration
+- UI structure and reusable components
+- GitHub documentation
+
+## Resume Bullet Version
+
+- Developed a Laravel-based e-commerce application for Formula 1 merchandise with catalog, cart, checkout, order management, and Midtrans payment integration.
+- Implemented admin dashboard features for managing products, users, and orders using Laravel controllers, models, migrations, and Blade templates.
+- Structured relational database entities for products, carts, orders, transactions, teams, and drivers, supported by migration and seeder workflows.

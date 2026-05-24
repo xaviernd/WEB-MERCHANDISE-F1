@@ -1,2 +1,23 @@
-# WEB-MERCHANDISE-F1
-WEB Merchandise dari Tugas Besar mata kuliah pemrograman web, web ini sudah berisi semua data yang diperlukan dari sebuah web
+/vendor
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/logs/*.log
+/bootstrap/cache/*.php
+.env
+.env.backup
+.env.production
+database/database.sqlite
+*.sqlite
+*.sql
+.DS_Store
+Thumbs.db
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/.idea
+/.vscode

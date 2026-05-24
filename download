@@ -1,0 +1,46 @@
+# Deployment Guide
+
+## Pre-Deployment Checklist
+
+- [ ] `.env` tidak ikut di-commit.
+- [ ] `APP_ENV=production`.
+- [ ] `APP_DEBUG=false`.
+- [ ] Database production sudah dibuat.
+- [ ] Midtrans production/sandbox key sudah benar.
+- [ ] Storage link sudah dibuat.
+- [ ] Permission folder `storage` dan `bootstrap/cache` sudah benar.
+
+## Build Asset
+
+```bash
+npm install
+npm run build
+```
+
+## Laravel Optimization
+
+```bash
+php artisan config:cache
+php artisan route:cache
+php artisan view:cache
+```
+
+## Storage Link
+
+```bash
+php artisan storage:link
+```
+
+## Migration Production
+
+```bash
+php artisan migrate --force
+```
+
+## Security Notes
+
+- Jangan upload `.env` ke GitHub.
+- Jangan upload database lokal yang berisi data user.
+- Jangan expose Midtrans server key.
+- Gunakan HTTPS untuk production.
+- Gunakan `APP_DEBUG=false` di production.
